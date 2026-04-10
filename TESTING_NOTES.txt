@@ -1,0 +1,15 @@
+Testing I actually ran in the build environment:
+- JavaScript syntax check with Node: PASS
+- Asset bundle check: PASS (index.html, style.css, app.js, logo.png present)
+- Local storage / share code reviewed and bundled in one app
+
+What still needs real-device verification:
+- GPS unlock in Safari/Chrome on phone
+- Camera/gallery upload permissions on mobile
+- Map rendering from GitHub Pages with network access
+
+Recommended first real-world test:
+1. Create a 2-stop tour
+2. Save and reopen it
+3. Use Send tur and open the link on the same phone
+4. Walk to the first stop and test GPS unlock
